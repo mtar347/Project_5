@@ -13,11 +13,13 @@
 <img src="Play_update.png" width = "400" height = "400">
 <h3>With a vast tutorials that allow you to create games with many different aspects that follow</h3>
 <img src="play_teach.gif" width = "400" height = "400">
+<img src="play_doc.gif" width = "400" height = "400">
 <h3>This is an interesting topic for me due to my goal in being part of the game development industry and it has the ability to show my ideas on a canvas</h3>
 
 <h2>For the second Library</h2>
 <h3>The P5.Joystick library is a library that focuses on the aspect of integration with physical joysticks and ability to configure the controls to fit with the users preference and uses gamepad API </h3>
 <h3>The library was updated 2 years ago</h3>
+<img src = "Joystick_tut.gif" width = "400" height = "400">
 <h3>with basic tutorials from both this library and the gamepad API</h3>
 <h3>This would be an interesting topic to discuss to have the understanding between software and hardware and can show the changes it has in the real world</h3>
 
