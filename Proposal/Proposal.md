@@ -1,6 +1,6 @@
 
 <h1 style = "text-align:center">This is my Proposal</h1>
----
+
 
 ><h2>The three libraries I researched and considered</h2>
 >><h3>1.[p5Play](https://github.com/quinton-ashley/p5play/tree/main)</h3>
