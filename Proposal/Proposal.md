@@ -3,6 +3,6 @@
 ---
 ><h2>The three libraries I researched and considered</h2>|
 >
->><h3>[p5Play](https://github.com/quinton-ashley/p5play/tree/main)</h3>
->><h3>[p5.Joystick](https://github.com/Vamoss/p5.joystick/tree/main)</h3>
->><h3>[p5.part](https://github.com/jbakse/p5.party)</h3>
+>><h3>([p5Play](https://github.com/quinton-ashley/p5play/tree/main))</h3>
+>><h3>([p5.Joystick](https://github.com/Vamoss/p5.joystick/tree/main))</h3>
+>><h3>([p5.part](https://github.com/jbakse/p5.party))</h3>
