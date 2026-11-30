@@ -26,7 +26,9 @@
 <h2>The last Library</h2>
 <h3>The P5.Party Library is a library is made to prototype online multi-user sketches with p5.js. It allows the user to interact with the sketch while others are on it allowing the feel of a team interacting with one sketch</h3>
 <h3>The last few updates were last month on the github</h3>
+<img src="party_tut.gif" width = "400" height = "400">
 <h3>With a vast amount of tutorials both on github and on their Notion documentation it gives detailed instructions on how to create multi-user sketches.</h3>
+<img src="party_not.gif" width = "400" height = "400">
 <h3>This would be a interesting topic due to the want of knowing how to make multiplayer games using a basic engine and could help make my portfolio interesting.</h3>
 
 <h2>Topic choice</h2>
