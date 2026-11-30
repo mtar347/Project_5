@@ -12,6 +12,7 @@
 <h3>The last demo post being Nov 25th on [codevre](https://codevre.com/profile?uid=bTC7gjpSpkTgfyD7VRiZdh3iJFw2)</h3>
 <img src="Play_update.png" width = "400" height = "400">
 <h3>With a vast tutorials that allow you to create games with many different aspects that follow</h3>
+<img src="play_teach.gif" width = "400" height = "400">
 <h3>This is an interesting topic for me due to my goal in being part of the game development industry and it has the ability to show my ideas on a canvas</h3>
 
 <h2>For the second Library</h2>
