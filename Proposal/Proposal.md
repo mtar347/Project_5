@@ -33,6 +33,7 @@
 
 <h2>Topic choice</h2>
 <h3>For my final project I would want to make a game that is about a player avoiding the rain while using their trusty umbrella that blocks all rain drops from touching the player. With the use of the p5.Play library I could use the physics engine to make objects be attracted to the player model and the umbrella as a surface that makes the disappear once it touches the object and using the arrow keys or WASD to guide the player and the umbrella. </h3>
+<img src="Design1.png" width = "400" height = "400"><img src="design2.png" width = "400" height = "400"><img src="design3" width = "400" height = "400">
 
 <h2>Questions</h2>
 <h3>Would the use of only keyboard keys give more feeling of interaction then keyboard and mouse?</h3>
