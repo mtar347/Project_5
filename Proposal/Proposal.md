@@ -38,5 +38,5 @@
 <h2>Questions</h2>
 <h3>Would the use of only keyboard keys give more feeling of interaction then keyboard and mouse?</h3>
 <h3>Does the subject of avoiding rain give you more reason to play more compared to a fictional scenario? </h3>
-<h3>Does the idea of raindrop give you the sense of urgency when trying to win the game?</h3>
+<h3>Does the idea of raindrop following the character give you the sense of urgency when trying to win the game?</h3>
 
