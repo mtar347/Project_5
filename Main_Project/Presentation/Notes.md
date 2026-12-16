@@ -16,7 +16,6 @@
 
 <h2>Final Process</h2>
 <h3>For this project my goal was to have a overhead view of an umbrella dodging rain drops.</h3>
-<img src="Design1.png" width = "400" height = "400"><img src="design2.png" width = "400" height = "400"><img src="design3.png" width = "400" height = "400">
 <img src="mockup.png" width = "400" height = "400">
 <h3>But the issue with q5.play is that establishing a update function was giving me a hard time with a very limited amount of time</h3>
 
