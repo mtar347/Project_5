@@ -20,7 +20,10 @@
 <h3>For my final project I would want to make a game that is about a player avoiding the rain while using their trusty umbrella that blocks all rain drops from touching the player. With the use of the p5.Play library I could use the physics engine to make objects be attracted to the player model and the umbrella as a surface that makes the disappear once it touches the object and using the arrow keys or WASD to guide the player and the umbrella. </h3>
 <img src="Design1.png" width = "400" height = "400"><img src="design2.png" width = "400" height = "400"><img src="design3.png" width = "400" height = "400">
 
-<h2>Questions</h2>
-<h3>Would the use of only keyboard keys give more feeling of interaction then keyboard and mouse?</h3>
-<h3>Does the subject of avoiding rain give you more reason to play more compared to a fictional scenario? </h3>
-<h3>Does the idea of raindrop following the character give you the sense of urgency when trying to win the game?</h3>
+<h2>References</h2>
+<h3>https://www.youtube.com/watch?v=ZQ23FHfgA0A&t=8s</h3>
+<h3>https://q5js.substack.com/p/q5play-v40-released </h3>
+<h3>https://q5play.org/learn/sprite?page=4</h3>
+<h3>https://p5js.org/reference/p5.Element/remove/</h3>
+<h3>https://p5js.org/reference/p5.Element/style/</h3>
+
