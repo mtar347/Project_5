@@ -17,7 +17,7 @@
 <h2>Final Process</h2>
 <h3>For this project my goal was to have a overhead view of an umbrella dodging rain drops.</h3>
 <img src="mockup.png" width = "400" height = "400">
-<h3>But the issue with q5.play is that establishing a update function was giving me a hard time with a very limited amount of time</h3>
+<h3>But the issue with q5.play is that establishing a update function was giving me a hard time with a very limited amount of time so I changed the concept and made the sprites move around with music playing in the background as if they're dancing with the use of moveTo action in the q5play library</h3>
 
 <h2>References</h2>
 <h3>https://www.youtube.com/watch?v=ZQ23FHfgA0A&t=8s</h3>
