@@ -2,7 +2,7 @@
 <h1 style = "text-align:center">Main Process</h1>
 
 
-><h2>The three libraries I researched and considered</h2>
+><h2>Using q5.play Library</h2>
 ><h3>1.[q5.Play]((https://q5play.org/learn/))</h3>
 
 
@@ -14,9 +14,11 @@
 <h3>This is an interesting topic for me due to my goal in being part of the game development industry and it has the ability to show my ideas on a canvas</h3>
 
 
-<h2>Topic choice</h2>
-<h3>For my final project I would want to make a game that is about a player avoiding the rain while using their trusty umbrella that blocks all rain drops from touching the player. With the use of the p5.Play library I could use the physics engine to make objects be attracted to the player model and the umbrella as a surface that makes the disappear once it touches the object and using the arrow keys or WASD to guide the player and the umbrella. </h3>
+<h2>Final Process</h2>
+<h3>For this project my goal was to have a overhead view of an umbrella dodging rain drops.</h3>
 <img src="Design1.png" width = "400" height = "400"><img src="design2.png" width = "400" height = "400"><img src="design3.png" width = "400" height = "400">
+<img src="mockup.png" width = "400" height = "400">
+<h3>But the issue with q5.play is that establishing a update function was giving me a hard time with a very limited amount of time</h3>
 
 <h2>References</h2>
 <h3>https://www.youtube.com/watch?v=ZQ23FHfgA0A&t=8s</h3>
